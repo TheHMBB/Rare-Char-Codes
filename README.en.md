@@ -26,8 +26,10 @@ characters before this supplement) and the `pinyin_simp` reverse-lookup table
    (215 via zdic.net lookup, 2,357 from lxgw/wubi86-super)
 2. **Still no Wubi code**: 405 characters (pinyin known, code column empty;
    mostly Extension H, compatibility supplement, and private-use characters)
-3. **Wubi code but no pinyin reading**: 29,509 characters (pinyin column empty;
-   mostly Extension B ancient characters with no Mandarin reading data)
+3. **Wubi code but no pinyin reading**: 29,169 characters (pinyin column empty;
+   mostly Extension B ancient characters with no Mandarin reading data). 340 of them
+   (Extension A and basic block) had pinyin readings supplemented on 2026-12-30
+   via zdic.net lookup; their `source` column reads "极点合并表（拼音：汉典查询）"
 4. **Code corrections**: 𰻝 and 𰻞, corrected from the erroneous code `pwya`
    to `pwyp` after verification on zdic.net
 
@@ -37,9 +39,9 @@ characters before this supplement) and the `pinyin_simp` reverse-lookup table
 | --- | --- |
 | Characters total | 32,488 |
 | With Wubi 86 code | 32,083 |
-| With pinyin reading | 2,979 |
-| With both | 2,574 |
-| Wubi only, no pinyin | 29,509 |
+| With pinyin reading | 3,319 |
+| With both | 2,914 |
+| Wubi only, no pinyin | 29,169 |
 | Pinyin only, no Wubi code | 405 |
 
 ## File format
@@ -59,7 +61,7 @@ Tab-separated, UTF-8, with a header row:
 ### `data/missing_codes.tsv`
 
 Characters still missing a code, for future completion: the `type` column separates
-"无五笔码" (no Wubi code, 405) from "无拼音" (no pinyin, 29,509).
+"无五笔码" (no Wubi code, 405) from "无拼音" (no pinyin, 29,169).
 
 ## Sources and licensing notes
 
@@ -81,7 +83,9 @@ The `source` column records where each Wubi code came from:
 
 Pinyin readings come from the Unihan database and mozillazg/pinyin-data (MIT licensed,
 notice retained), exported via the reverse-lookup dictionary built from Rime Frost's
-large character table and related sources.
+large character table and related sources. The 340 Extension A / basic-block readings
+supplemented on 2026-12-30 come from per-character zdic.net lookups (factual data),
+marked row by row in the `source` column.
 
 This repository's data is licensed under **CC BY 4.0** (see LICENSE); please
 attribute the source when using it. Upstream parts with unclear licensing
