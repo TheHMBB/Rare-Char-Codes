@@ -26,22 +26,22 @@ characters before this supplement) and the `pinyin_simp` reverse-lookup table
    (215 via zdic.net lookup, 2,357 from lxgw/wubi86-super)
 2. **Still no Wubi code**: 405 characters (pinyin known, code column empty;
    mostly Extension H, compatibility supplement, and private-use characters)
-3. **Wubi code but no pinyin reading**: 29,169 characters (pinyin column empty;
+3. **Wubi code but no pinyin reading**: 28,969 characters (pinyin column empty;
    mostly Extension B ancient characters with no Mandarin reading data). 340 of them
-   (Extension A and basic block) had pinyin readings supplemented on 2026-12-30
+   (Extension A and basic block) had pinyin readings supplemented on 2026-12-30, plus 200 Extension B characters on 2026-12-31
    via zdic.net lookup; their `source` column reads "极点合并表（拼音：汉典查询）"
 4. **Code corrections**: 𰻝 and 𰻞, corrected from the erroneous code `pwya`
    to `pwyp` after verification on zdic.net
 
-## Coverage (2026-12-30)
+## Coverage (2026-12-31)
 
 | Item | Count |
 | --- | --- |
 | Characters total | 32,488 |
 | With Wubi 86 code | 32,083 |
-| With pinyin reading | 3,319 |
-| With both | 2,914 |
-| Wubi only, no pinyin | 29,169 |
+| With pinyin reading | 3,519 |
+| With both | 3,114 |
+| Wubi only, no pinyin | 28,969 |
 | Pinyin only, no Wubi code | 405 |
 
 ## File format
@@ -61,7 +61,7 @@ Tab-separated, UTF-8, with a header row:
 ### `data/missing_codes.tsv`
 
 Characters still missing a code, for future completion: the `type` column separates
-"无五笔码" (no Wubi code, 405) from "无拼音" (no pinyin, 29,169).
+"无五笔码" (no Wubi code, 405) from "无拼音" (no pinyin, 28,969).
 
 ## Sources and licensing notes
 
